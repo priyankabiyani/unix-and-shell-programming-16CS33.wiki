@@ -4,5 +4,7 @@
 
 **Snap:**
 
+`Constantly shows line,column and character position`
+
 ![](https://github.com/priyankabiyani/unix-and-shell-programming-16CS33/blob/master/nano-c.PNG?raw=true)
 
