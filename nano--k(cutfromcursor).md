@@ -3,3 +3,11 @@
 **Command to be written:** nano -k assignment.txt
   
 **Snaps:**
+
+* Before cutting the text :
+
+![](https://github.com/priyankabiyani/unix-and-shell-programming-16CS33/blob/master/nano-k01.PNG?raw=true)
+
+* After cutting the text using ^K :
+
+![](https://github.com/priyankabiyani/unix-and-shell-programming-16CS33/blob/master/nano-k2.PNG?raw=true)
