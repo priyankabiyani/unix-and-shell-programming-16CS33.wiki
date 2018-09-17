@@ -1,6 +1,6 @@
 Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 
-USN: 2GI17CS101
+USN: 2GI17CS100
 
 GIT, Belgaum
 
